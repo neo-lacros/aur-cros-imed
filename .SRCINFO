@@ -13,7 +13,7 @@ pkgbase = cros-imed
 	makedepends = dbus
 	makedepends = freetype2
 	makedepends = fontconfig
-	source = cros-imed::git+https://github.com/neo-lacros/cros-imed.git#tag=v${pkgver}
+	source = cros-imed::git+https://github.com/neo-lacros/cros-imed.git#tag=v0.1.0
 	sha256sums = SKIP
 
 pkgname = cros-imed

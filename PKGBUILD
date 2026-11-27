@@ -19,7 +19,7 @@ makedepends=(
   'fontconfig'
 )
 source=(
-  'cros-imed::git+https://github.com/neo-lacros/cros-imed.git#tag=v${pkgver}'
+  "cros-imed::git+https://github.com/neo-lacros/cros-imed.git#tag=v${pkgver}"
 )
 sha256sums=('SKIP')
 
