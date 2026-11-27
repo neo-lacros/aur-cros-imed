@@ -1,0 +1,42 @@
+pkgbase = cros-imed
+	pkgdesc = ChromeOS IME daemon with Wayland, IBus, XIM, and Proto-Mode support
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/neo-lacros/cros-imed
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = clang
+	makedepends = git
+	makedepends = pkgconf
+	makedepends = wayland
+	makedepends = wayland-protocols
+	makedepends = dbus
+	makedepends = freetype2
+	makedepends = fontconfig
+	source = cros-imed::git+https://github.com/neo-lacros/cros-imed.git#tag=v${pkgver}
+	sha256sums = SKIP
+
+pkgname = cros-imed
+	pkgdesc = ChromeOS IME daemon with Wayland, IBus, XIM, and Proto-Mode support
+	depends = gcc-libs
+	depends = glibc
+	depends = dbus
+	depends = wayland
+	depends = freetype2
+	depends = fontconfig
+	optdepends = cros-ime-decoder-bin: ChromeOS proprietary Proto-Mode IME decoder backend
+	optdepends = cros-ime-plugin-mozc: Mozc IME plugin
+	optdepends = cros-ime-plugin-cjk: CJK IME plugin
+	optdepends = cros-ime-plugin-rulebased: Rule-based IME plugin
+
+pkgname = cros-ime-plugin-mozc
+	pkgdesc = Mozc IME plugin for cros-imed
+	depends = cros-imed
+
+pkgname = cros-ime-plugin-cjk
+	pkgdesc = CJK IME plugin for cros-imed
+	depends = cros-imed
+
+pkgname = cros-ime-plugin-rulebased
+	pkgdesc = Rule-based IME plugin for cros-imed
+	depends = cros-imed
